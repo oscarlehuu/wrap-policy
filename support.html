@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wrap Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #007aff;
+      --border: #dbe4f0;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "Helvetica Neue", sans-serif;
+      background: linear-gradient(180deg, var(--bg), #eef4ff);
+      color: var(--text);
+      padding: 32px 16px 64px;
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 24px;
+      padding: 28px 24px;
+      box-shadow: 0 18px 60px rgba(15, 23, 42, 0.08);
+    }
+    h1, h2 { letter-spacing: -0.03em; }
+    h1 { font-size: 2.4rem; margin: 0 0 8px; }
+    h2 { font-size: 1.2rem; margin-top: 28px; }
+    p, li { color: var(--muted); line-height: 1.65; font-size: 1rem; }
+    .eyebrow {
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin-bottom: 14px;
+    }
+    a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="eyebrow">Wrap</div>
+      <h1>Support</h1>
+      <p>If you need help with Wrap, use the support options below.</p>
+
+      <h2>Common help topics</h2>
+      <ul>
+        <li>Restoring a previous purchase</li>
+        <li>Onboarding and paywall issues</li>
+        <li>App Store screenshot mode</li>
+        <li>Task syncing and local data questions</li>
+      </ul>
+
+      <h2>How to get help</h2>
+      <p>Please open a support request through the repository issues page:</p>
+      <p><a href="https://github.com/oscarlehuu/wrap-policy/issues">github.com/oscarlehuu/wrap-policy/issues</a></p>
+
+      <h2>Privacy</h2>
+      <p>You can read the Wrap privacy policy here:</p>
+      <p><a href="./privacy-policy.html">Privacy Policy</a></p>
+    </div>
+  </div>
+</body>
+</html>
